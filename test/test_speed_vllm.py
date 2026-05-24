@@ -420,3 +420,5 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+# python test/test_speed_vllm.py Qwen3-32B 8331 --requests 128 --threads 16 --max-tokens 1024
